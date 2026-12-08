@@ -13,7 +13,7 @@ Designed with a focus on functionality, performance and simplicity.
 - Tracer ESP
 - Car ESP
 - HP ESP
-- Silent Aim
+- AimBot
 
 ## Compatibility
 Compatibility depends on the executor and its supported features.

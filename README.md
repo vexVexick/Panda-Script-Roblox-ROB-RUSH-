@@ -14,6 +14,7 @@ Designed with a focus on functionality, performance and simplicity.
 - Car ESP
 - HP ESP
 - AimBot
+- Silent Aim
 
 ## Compatibility
 Compatibility depends on the executor and its supported features.
